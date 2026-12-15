@@ -121,7 +121,9 @@ describe("parseManifest marketplace outputs", () => {
 	});
 });
 
-describe("composeMarketplace", () => {
+// These build full 1920x960 images: about 1 s each on a desktop, but one timed out at vitest's
+// default 5 s on a busy CI runner, so they get more room.
+describe("composeMarketplace", { timeout: 30_000 }, () => {
 	const solid = (r: number, g: number, b: number): string => {
 		const png = new PNG({ width: 8, height: 4 });
 		for (let i = 0; i < png.data.length; i += 4) png.data.set([r, g, b, 255], i);
