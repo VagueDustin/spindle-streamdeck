@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1
+
+- Updates the Stream Deck SDK to 3.0.7, which stops a failed log write from crashing the plugin.
+- Updates the build and test tools. Nothing else changes.
+
 ## 1.2.0
 
 - The release download is named after its version, for example `Spindle-1.2.0.streamDeckPlugin`, so a downloaded copy says which release it is.
