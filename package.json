@@ -1,6 +1,6 @@
 {
 	"name": "spindle-streamdeck",
-	"version": "1.2.0",
+	"version": "1.2.1",
 	"description": "Now Playing for Home Assistant on a Stream Deck+ dial.",
 	"license": "MIT",
 	"private": true,
